@@ -1,7 +1,7 @@
 import { Badge } from "@/components/ui/badge";
 import { motion, AnimatePresence } from "framer-motion";
 import { AnimatedTitle } from "./animations/AnimatedSection";
-import { ExternalLink, Cloud, Server, Database, Activity, Building } from "lucide-react";
+import { ExternalLink, Cloud, Server, Database, Activity, Building, GitCompare, Code2 } from "lucide-react";
 import { useState } from "react";
 
 export type Project = {
@@ -21,34 +21,62 @@ export type Project = {
 const projects: Project[] = [
   // 2026 Projects
   {
-    title: "DevPlatform — End-to-End GitOps Platform",
-    description: "A production-grade Internal Developer Platform spanning three repositories: Terraform-driven K8s namespace provisioning with RBAC isolation, a full-stack IDP control plane for approval-based governance, and ArgoCD-synced GitOps manifests for automated deployments.",
-    tags: ["Terraform", "ArgoCD", "Kubernetes", "Jenkins", "FastAPI", "React", "OPA", "RBAC"],
+    title: "Platform-Infrastructure — GitOps IaC Layer",
+    description: "The infrastructure provisioning tier of a 3-repo GitOps platform. Provisions secure, isolated Kubernetes namespaces via Terraform with RBAC bindings, ResourceQuotas, and default-deny NetworkPolicies — all triggered through a self-service PR workflow orchestrated by Jenkins.",
+    tags: ["Terraform", "Kubernetes", "Jenkins", "RBAC", "NetworkPolicy", "Shell"],
     year: "2026",
     degree: "Masters",
     icon: Building,
     highlights: [
-      "Self-service namespace provisioning with Terraform, Ansible & OPA guardrails",
-      "Full-stack IDP control plane with approval workflows & admin dashboard",
-      "ArgoCD GitOps delivery with automated dev syncs & manual prod gates"
+      "Self-service namespace provisioning via PR-driven Jenkins pipeline",
+      "Terraform modules for namespace + quota + limits + RBAC bindings",
+      "Zero-trust network isolation with default-deny NetworkPolicies"
     ],
-    github: "https://github.com/brahmanyasudulagunta/DevPlatform"
+    github: "https://github.com/brahmanyasudulagunta/Platform-Infrastructure"
+  },
+  {
+    title: "Application-Code — IDP Control Plane",
+    description: "The application tier of the platform. A full-stack IDP control plane (React + FastAPI + PostgreSQL) enabling team self-service namespace and ArgoCD application requests with approval-based governance and admin dashboards.",
+    tags: ["FastAPI", "React", "PostgreSQL", "Docker Compose", "JWT", "RBAC"],
+    year: "2026",
+    degree: "Masters",
+    icon: Code2,
+    highlights: [
+      "Approval-based infrastructure request workflow (submit → review → apply)",
+      "Role-based admin dashboard for inspecting and approving pending changes",
+      "Dockerized full-stack setup with FastAPI backend and React frontend"
+    ],
+    github: "https://github.com/brahmanyasudulagunta/Application-Code"
+  },
+  {
+    title: "Gitops-Manifests — ArgoCD Delivery",
+    description: "The continuous delivery tier of the platform. Contains declarative Kubernetes manifests and ArgoCD application configs for deploying services across develop and production environments. Acts as the single source of truth for what runs in the cluster.",
+    tags: ["ArgoCD", "Kubernetes", "YAML", "GitOps", "Jenkins"],
+    year: "2026",
+    degree: "Masters",
+    icon: GitCompare,
+    highlights: [
+      "ArgoCD auto-sync for develop, manual approval gates for production",
+      "Jenkins CI auto-updates image tags after successful Docker builds",
+      "Health probes, rolling updates, and namespace isolation per environment"
+    ],
+    github: "https://github.com/brahmanyasudulagunta/Gitops-Manifests"
   },
   // 2025 Projects
   {
-    title: "Metrics-Dashboard — DevOps Monitoring",
-    description: "An enterprise-grade observability platform designed for real-time system and container orchestration monitoring. Built to visualize complex PromQL queries and health metrics across multi-node clusters.",
-    tags: ["React", "FastAPI", "Prometheus", "cAdvisor", "TypeScript", "PostgreSQL"],
+    title: "Metrics — DevOps Monitoring Dashboard",
+    description: "A Kubernetes-native monitoring dashboard providing real-time visibility into cluster health, pod performance, and HTTP traffic metrics. Deployable via Helm with built-in Prometheus stack or connectable to existing monitoring infrastructure.",
+    tags: ["React", "FastAPI", "Prometheus", "Helm", "Kubernetes", "TypeScript", "PostgreSQL"],
     year: "2025",
     degree: "Masters",
     icon: Activity,
     video: "/projects/metrics.mp4",
     highlights: [
-      "Real-time resource utilization tracking for Kubernetes pods and nodes",
-      "Integrated custom PromQL explorer with dynamic visualization components",
+      "Helm-packaged deployment with optional bundled Prometheus stack",
+      "Real-time CPU/Memory stats, Kubernetes Explorer, and optimization insights",
       "Secure RBAC-enabled API architecture with persistent metric logging"
     ],
-    github: "https://github.com/brahmanyasudulagunta/Metrics-Dashboard"
+    github: "https://github.com/brahmanyasudulagunta/Metrics"
   },
   {
     title: "ListenIn — GCP Cloud Deployment",
