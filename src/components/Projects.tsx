@@ -1,7 +1,7 @@
 import { Badge } from "@/components/ui/badge";
 import { motion, AnimatePresence } from "framer-motion";
 import { AnimatedTitle } from "./animations/AnimatedSection";
-import { ExternalLink, Cloud, Server, Database, Activity, Building, GitCompare, Code2 } from "lucide-react";
+import { ExternalLink, Cloud, Server, Database, Activity, Building, GitCompare, Code2, Bot } from "lucide-react";
 import { useState } from "react";
 
 export type Project = {
@@ -91,6 +91,20 @@ const projects: Project[] = [
       "Full server bootstrap script for reproducible GCP VM provisioning"
     ],
     github: "https://listenin.phanendraguptha.com/"
+  },
+  {
+    title: "SecureBot — RAG Network Security Tutor",
+    description: "An AI-powered intelligent tutoring system using Retrieval-Augmented Generation (RAG) to answer Network Security questions from 26 lecture PDFs. Features a Tutor Agent with semantic search and web fallback, plus a Quiz Agent generating mixed-format assessments.",
+    tags: ["LangChain", "ChromaDB", "Google Gemini", "RAG", "Python", "Streamlit", "Docker"],
+    year: "2025",
+    degree: "Masters",
+    icon: Bot,
+    highlights: [
+      "RAG pipeline with ChromaDB vector store and sentence-transformer embeddings",
+      "Dual-agent architecture: Tutor Agent (Q&A) + Quiz Agent (assessment generation)",
+      "LLM-based query classification with DuckDuckGo web search fallback"
+    ],
+    github: "https://github.com/jatinmallarapu/CS5342-Security-Tutor-Bot-Group7"
   },
 
   {
