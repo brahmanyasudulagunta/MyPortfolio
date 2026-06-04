@@ -1,5 +1,5 @@
 import { Button } from "@/components/ui/button";
-import { Github, Linkedin, Mail, ChevronDown } from "lucide-react";
+import { Github, Mail, ChevronDown } from "lucide-react";
 import { motion } from "framer-motion";
 import { GlowingGrid, ParticleField } from "./animations/FloatingElements";
 const textVariants = {
@@ -83,7 +83,6 @@ const Hero = () => {
             >
               {[
                 { href: "https://github.com/brahmanyasudulagunta", icon: Github, label: "GitHub" },
-                { href: "https://linkedin.com/in/brahmanyasudulagunta", icon: Linkedin, label: "LinkedIn" },
                 { href: "mailto:sudulaguntabrahmanyaasrit@gmail.com", icon: Mail, label: "Email" },
               ].map((social) => (
                 <a

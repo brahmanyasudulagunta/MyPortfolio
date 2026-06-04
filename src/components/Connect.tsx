@@ -5,7 +5,7 @@ import { useToast } from "@/components/ui/use-toast";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { Button } from "@/components/ui/button";
-import { Copy, MapPin, Send, Github, Linkedin, Mail } from "lucide-react";
+import { Copy, MapPin, Send, Github, Mail } from "lucide-react";
 
 const Connect = () => {
   const [isSubmitting, setIsSubmitting] = useState(false);

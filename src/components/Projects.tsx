@@ -162,7 +162,7 @@ const Projects = () => {
   return (
     <section id="projects" className="py-24 relative bg-background">
       <div className="container mx-auto px-6 max-w-7xl">
-        
+
         {/* Header & Filters */}
         <div className="mb-16 flex flex-col md:flex-row md:items-end justify-between gap-6">
           <div>
@@ -174,21 +174,19 @@ const Projects = () => {
           <div className="flex gap-3 bg-card border border-border/50 p-1.5 rounded-full shadow-sm">
             <button
               onClick={() => setFilter("All")}
-              className={`px-6 py-2 rounded-full text-sm font-semibold transition-all duration-300 ${
-                filter === "All" 
-                  ? "bg-primary text-primary-foreground shadow-md" 
+              className={`px-6 py-2 rounded-full text-sm font-semibold transition-all duration-300 ${filter === "All"
+                  ? "bg-primary text-primary-foreground shadow-md"
                   : "text-muted-foreground hover:text-foreground hover:bg-secondary/50"
-              }`}
+                }`}
             >
               All ({projects.length})
             </button>
             <button
               onClick={() => setFilter("Featured")}
-              className={`px-6 py-2 rounded-full text-sm font-semibold transition-all duration-300 ${
-                filter === "Featured" 
-                  ? "bg-primary text-primary-foreground shadow-md" 
+              className={`px-6 py-2 rounded-full text-sm font-semibold transition-all duration-300 ${filter === "Featured"
+                  ? "bg-primary text-primary-foreground shadow-md"
                   : "text-muted-foreground hover:text-foreground hover:bg-secondary/50"
-              }`}
+                }`}
             >
               Featured ({featuredProjects.length})
             </button>
@@ -293,7 +291,7 @@ const Projects = () => {
                           className="w-full h-full object-cover absolute inset-0 transition-transform duration-700 group-hover:scale-105"
                         />
                       ) : (
-                         <div className="w-full h-full flex items-center justify-center text-muted-foreground/50 border border-dashed border-border/50 rounded-2xl">No Media Highlighted</div>
+                        <div className="w-full h-full flex items-center justify-center text-muted-foreground/50 border border-dashed border-border/50 rounded-2xl">No Media Highlighted</div>
                       )}
                     </div>
 
@@ -303,11 +301,11 @@ const Projects = () => {
                         <project.icon className="w-4 h-4" />
                         Featured Demo
                       </div>
-                      
+
                       <h3 className="text-3xl md:text-4xl font-extrabold text-foreground mb-5 tracking-tight">
                         {project.title}
                       </h3>
-                      
+
                       <p className="text-muted-foreground text-lg mb-8 leading-relaxed">
                         {project.description}
                       </p>
@@ -315,8 +313,8 @@ const Projects = () => {
                       <div className="space-y-4 mb-10">
                         {project.highlights.map((highlight, i) => (
                           <div key={i} className="flex gap-4 items-start">
-                             <div className="mt-2 w-1.5 h-1.5 rounded-full bg-primary shrink-0 opacity-80" />
-                             <span className="text-base text-foreground/90">{highlight}</span>
+                            <div className="mt-2 w-1.5 h-1.5 rounded-full bg-primary shrink-0 opacity-80" />
+                            <span className="text-base text-foreground/90">{highlight}</span>
                           </div>
                         ))}
                       </div>

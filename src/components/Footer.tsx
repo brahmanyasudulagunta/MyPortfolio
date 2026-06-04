@@ -1,4 +1,4 @@
-import { Github, Linkedin, Mail } from "lucide-react";
+import { Github, Mail } from "lucide-react";
 
 const Footer = () => {
   return (
@@ -17,14 +17,6 @@ const Footer = () => {
               className="text-muted-foreground hover:text-primary transition-smooth"
             >
               <Github className="h-5 w-5" />
-            </a>
-            <a
-              href="https://linkedin.com/in/brahmanyasudulagunta"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-muted-foreground hover:text-primary transition-smooth"
-            >
-              <Linkedin className="h-5 w-5" />
             </a>
             <a
               href="mailto:sudulaguntabrahmanyaasrit@gmail.com"
