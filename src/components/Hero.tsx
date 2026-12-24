@@ -1,5 +1,5 @@
 import { Button } from "@/components/ui/button";
-import { Github, Mail, ChevronDown } from "lucide-react";
+import { Github, Linkedin, Mail, ChevronDown } from "lucide-react";
 import { motion } from "framer-motion";
 import { GlowingGrid, ParticleField } from "./animations/FloatingElements";
 const textVariants = {
@@ -26,7 +26,7 @@ const Hero = () => {
               transition={{ duration: 0.5, delay: 0.2 }}
             >
               <div className="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse" />
-              Available May 2026 &nbsp;·&nbsp; Full-time &nbsp;·&nbsp; OPT/STEM Ready
+              AI Engineer @ DataFactZ &nbsp;·&nbsp; OPT/STEM Ready
             </motion.div>
 
             <motion.div
@@ -56,7 +56,7 @@ const Hero = () => {
                className="mt-6 mb-10"
             >
               <p className="text-xl md:text-2xl text-muted-foreground font-medium tracking-tight">
-                SRE & DevOps Engineer &nbsp;·&nbsp; TTU '26
+                AI & Data Engineer &nbsp;·&nbsp; TTU '26
               </p>
             </motion.div>
 
@@ -83,6 +83,7 @@ const Hero = () => {
             >
               {[
                 { href: "https://github.com/brahmanyasudulagunta", icon: Github, label: "GitHub" },
+                { href: "https://www.linkedin.com/in/brahmanya", icon: Linkedin, label: "LinkedIn" },
                 { href: "mailto:sudulaguntabrahmanyaasrit@gmail.com", icon: Mail, label: "Email" },
               ].map((social) => (
                 <a

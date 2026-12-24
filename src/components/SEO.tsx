@@ -8,10 +8,10 @@ interface SEOProps {
 }
 
 const SEO = ({
-  title = "Brahmanya Asrit Sudulagunta | Cloud & DevOps Engineer",
-  description = "Portfolio of Brahmanya Asrit Sudulagunta, a passionate Cloud & DevOps Engineer specializing in Kubernetes, Terraform, CI/CD, and scalable infrastructure.",
+  title = "Brahmanya Asrit Sudulagunta | AI & Data Engineer",
+  description = "Portfolio of Brahmanya Asrit Sudulagunta, an Artificial Intelligence & Data Engineer with an M.S. in Computer Science from Texas Tech University.",
   image = "/og-image.png", // Add a real path if available
-  url = "https://brahmanyasudulagunta.github.io/MyPortfolio/",
+  url = "https://brahmanya.com/",
 }: SEOProps) => {
   return (
     <Helmet>

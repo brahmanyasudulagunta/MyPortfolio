@@ -2,29 +2,29 @@ import { motion } from "framer-motion";
 
 const skillsData = [
   {
-    title: "Container & Orchestration",
-    skills: ["Kubernetes", "Docker", "Helm", "ArgoCD", "kind", "Docker Compose", "YAML"],
+    title: "Languages",
+    skills: ["Python", "SQL (T-SQL)", "TypeScript", "Go", "Bash / Shell", "YAML"],
   },
   {
-    title: "Infra & Cloud",
-    skills: ["Terraform", "Ansible", "AWS", "Google Cloud", "OpenStack", "Linux", "KVM / libvirt"],
+    title: "Cloud & Azure",
+    skills: ["Microsoft Azure", "Azure Functions", "Azure Blob Storage", "Azure SQL", "Microsoft Graph API", "AWS", "Google Cloud", "OpenStack"],
   },
   {
-    title: "CI/CD & Automation",
-    skills: ["Jenkins", "GitHub Actions", "GitLab CI", "Git", "Bash / Shell", "Python", "Infrastructure as Code"],
+    title: "Data Engineering",
+    skills: ["ETL Pipelines", "Data Quality Rules", "SQL Server", "PostgreSQL", "MySQL", "Redis", "SQLAlchemy"],
   },
   {
-    title: "Observability & Monitoring",
-    skills: ["Prometheus", "Grafana", "OpenTelemetry", "Datadog", "ELK Stack", "Nginx"],
+    title: "AI & APIs",
+    skills: ["Anthropic Claude API", "OpenAI API", "Gemini API", "RAG", "ChromaDB", "LangChain", "FastAPI", "React"],
   },
   {
-    title: "DevSecOps & Networking",
-    skills: ["HashiCorp Vault", "Trivy", "OPA / Policy-as-Code", "RBAC", "NetworkPolicies", "SSL / TLS", "DNS / TCP-IP / Firewalls"],
+    title: "DevOps & IaC",
+    skills: ["Docker", "Kubernetes", "Helm", "ArgoCD", "Terraform", "Ansible", "GitHub Actions", "Jenkins", "Git", "Linux"],
   },
   {
-    title: "AI Dev Tools",
-    skills: ["Cursor", "Antigravity", "GitHub Copilot", "OpenCode", "Gemini CLI"],
-  }
+    title: "Observability & Security",
+    skills: ["Prometheus", "Grafana", "OpenTelemetry", "Nginx", "HashiCorp Vault", "Trivy", "RBAC", "NetworkPolicies", "SSL / TLS"],
+  },
 ];
 
 const Skills = () => {
@@ -46,7 +46,7 @@ const Skills = () => {
             Skills
           </h2>
           <p className="text-muted-foreground text-lg max-w-2xl">
-            Technologies, frameworks, and tools I use to build cloud infrastructure, DevOps pipelines, and platform engineering solutions.
+            Technologies and platforms I use to build data pipelines, AI-enabled applications, and cloud infrastructure.
           </p>
           <div className="w-16 h-0.5 bg-primary/40 mt-10" />
         </motion.div>
@@ -63,7 +63,7 @@ const Skills = () => {
               transition={{ delay: index * 0.1, duration: 0.5 }}
             >
               {/* Left Column: Category Label */}
-              <div className="md:w-56 shrink-0 mt-1.5">
+              <div className="md:w-64 shrink-0 mt-1.5">
                 <h3 className="text-sm font-bold tracking-[0.2em] text-foreground uppercase">
                   {category.title}
                 </h3>

@@ -3,6 +3,7 @@ import { motion, AnimatePresence } from "framer-motion";
 import { useTheme } from "next-themes";
 import {
     Home,
+    Briefcase,
     User,
     GraduationCap,
     FolderKanban,
@@ -23,6 +24,7 @@ interface NavItem {
 
 const navItems: NavItem[] = [
     { id: "hero", label: "Home", icon: Home },
+    { id: "experience", label: "Experience", icon: Briefcase },
     { id: "projects", label: "Projects", icon: FolderKanban },
     { id: "skills", label: "Skills", icon: Wrench },
     { id: "education", label: "Education", icon: GraduationCap },

@@ -5,6 +5,7 @@ import Navbar from "@/components/Navbar";
 import SEO from "@/components/SEO";
 
 // Lazy load components below the fold for better initial load performance
+const Experience = lazy(() => import("@/components/Experience"));
 const Projects = lazy(() => import("@/components/Projects"));
 const Skills = lazy(() => import("@/components/Skills"));
 const Education = lazy(() => import("@/components/Education"));
@@ -27,6 +28,7 @@ const Index = () => {
         <Hero />
 
         <Suspense fallback={<LoadingFallback />}>
+          <Experience />
           <Projects />
           <Skills />
           <Education />

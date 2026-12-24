@@ -78,7 +78,7 @@ const Connect = () => {
               Let's Work Together
             </h2>
             <p className="text-muted-foreground text-lg max-w-md mb-12">
-              Actively seeking full-time Cloud, DevOps, and Platform Engineering roles. Open to industry and applied infrastructure positions.
+              Open to Data Engineering and AI Data Pipeline roles, as well as Cloud and DevOps opportunities.
             </p>
 
             <div className="flex flex-col gap-4 mb-8">
@@ -101,7 +101,7 @@ const Connect = () => {
               {/* Location Box */}
               <div className="flex items-center gap-4 p-4 rounded-xl border border-border/60 bg-secondary/20">
                 <MapPin className="h-5 w-5 text-muted-foreground shrink-0" />
-                <span className="text-muted-foreground">TX, USA — open to relocation & remote</span>
+                <span className="text-muted-foreground">Northville, MI — open to relocation & remote</span>
               </div>
             </div>
 
@@ -111,7 +111,7 @@ const Connect = () => {
             <div className="p-5 rounded-2xl border border-[#1a2e22] bg-[#0c1813] max-w-md">
               <div className="flex items-center gap-2 mb-2">
                 <div className="w-2 h-2 rounded-full bg-green-500 shadow-[0_0_5px_rgba(34,197,94,0.6)] animate-pulse" />
-                <span className="font-semibold text-green-500/90 text-sm tracking-wide">Available May 2026</span>
+                <span className="font-semibold text-green-500/90 text-sm tracking-wide">Open to New Roles</span>
               </div>
               <p className="text-sm text-green-500/70 leading-relaxed">
                 Available for full-time roles. Authorized to work in the US on OPT (STEM OPT eligible).

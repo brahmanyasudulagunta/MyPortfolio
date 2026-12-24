@@ -3,8 +3,8 @@ import { AnimatedSection, AnimatedTitle } from "./animations/AnimatedSection";
 
 const highlights = [
   { value: "10+", label: "Projects Built" },
-  { value: "May 2026", label: "Graduating (MS)" },
-  { value: "SRE / DevOps", label: "Focus Area" },
+  { value: "May 2026", label: "MS CS Graduate" },
+  { value: "AI & Data", label: "Focus Area" },
   { value: "OPT / STEM", label: "Work Auth" },
 ];
 
@@ -33,10 +33,8 @@ const About = () => {
                   transition={{ duration: 0.6, delay: 0.2 }}
                   className="relative pl-4 border-l-2 border-primary/50"
                 >
-                  I'm deeply passionate about the ever-evolving world of Cloud Computing and DevOps. There's something
-                  incredibly satisfying about automating complex workflows, optimizing infrastructure, and watching
-                  systems scale seamlessly. For me, it's not just about the technology—it's about solving real problems
-                  and making things work better.
+                  I'm an Artificial Intelligence Engineer at DataFactZ with an M.S. in Computer Science from Texas Tech
+                  University (May 2026) and a B.Tech in Computer Science from VIT.
                 </motion.p>
 
                 <motion.p
@@ -46,10 +44,9 @@ const About = () => {
                   transition={{ duration: 0.6, delay: 0.3 }}
                   className="relative pl-4 border-l-2 border-transparent hover:border-primary/30 transition-colors"
                 >
-                  My curiosity drives me to constantly explore new tools, frameworks, and best practices. Whether it's
-                  diving into Kubernetes orchestration, experimenting with Terraform configurations, or understanding
-                  the intricacies of CI/CD pipelines—I find joy in the learning process itself. Every challenge is an
-                  opportunity to grow, and every failure is a lesson that makes me stronger.
+                  My background spans data engineering, AI pipelines, and cloud infrastructure. I work mainly with
+                  Python, SQL, Docker, Kubernetes, Terraform, and CI/CD tooling, with a focus on building systems that
+                  are reliable, maintainable, and straightforward to operate.
                 </motion.p>
 
                 <motion.p
@@ -59,10 +56,9 @@ const About = () => {
                   transition={{ duration: 0.6, delay: 0.4 }}
                   className="relative pl-4 border-l-2 border-transparent hover:border-primary/30 transition-colors"
                 >
-                  I believe in building systems that are not just functional, but resilient, secure, and maintainable.
-                  The DevOps philosophy of continuous improvement resonates deeply with me—both in code and in life.
-                  I'm always eager to collaborate, share knowledge, and contribute to communities that push the
-                  boundaries of what's possible in cloud infrastructure.
+                  I prefer practical engineering over buzzwords: clean code, automated workflows, and clear
+                  documentation. I'm open to full-time roles in data engineering, AI data pipelines, and cloud
+                  infrastructure.
                 </motion.p>
               </AnimatedSection>
             </div>
